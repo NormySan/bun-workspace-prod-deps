@@ -1,0 +1,7 @@
+{
+  "name": "bun-workspace-prod-deps",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ]
+}
